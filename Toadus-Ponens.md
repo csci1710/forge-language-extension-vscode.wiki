@@ -45,5 +45,5 @@ Feedback on failing tests currently has to be instructor-provided. We suggest ph
 
 ## Issues
 
-- HALP ignores bounds on tests, which may be complicated.
+- Ignores bounds on tests, which may be complicated.
   
